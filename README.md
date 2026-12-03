@@ -33,6 +33,7 @@ pipeline both run in Microsoft Fabric.
 [![uv](https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logo=uv&logoColor=white)](uv.lock)
 
 </div>
+
 ## What the data shows
 
 ![The Overview page, with five cards, net revenue by month and net revenue by region](docs/report-overview.png)
