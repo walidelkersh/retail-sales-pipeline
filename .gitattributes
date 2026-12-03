@@ -1,0 +1,2 @@
+# the silver and gold steps and the checks are written in SQL, so show it in the language bar
+*.sql linguist-detectable
